@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Le Jardin, restaurant et cuisine généreuse.">
+    <title>Le Jardin | Restaurant</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <a class="brand" href="#accueil">Le Jardin<span>.</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+        <nav id="mainNav" aria-label="Navigation principale">
+            <a href="#accueil">Accueil</a>
+            <a href="#menu">Menu</a>
+            <a href="#apropos">À propos</a>
+            <a href="#reservation">Réservation</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="accueil">
+            <div class="hero-content">
+                <p class="eyebrow">Cuisine fraîche · Moment chaleureux</p>
+                <h1>Le plaisir de bien manger, tout simplement.</h1>
+                <p>Des recettes généreuses, des ingrédients soigneusement choisis et une ambiance conviviale.</p>
+                <a class="button" href="#menu">Voir le menu</a>
+            </div>
+        </section>
+
+        <section class="section" id="menu">
+            <p class="eyebrow">À découvrir</p>
+            <h2>Notre menu</h2>
+            <div class="menu-grid">
+                <article class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=80" alt="Salade fraîche composée">
+                    <div class="card-content">
+                        <h3>Salade du Jardin</h3>
+                        <p>Légumes frais, fromage et vinaigrette maison.</p>
+                        <strong>18 DT</strong>
+                    </div>
+                </article>
+                <article class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=800&q=80" alt="Assiette de pâtes">
+                    <div class="card-content">
+                        <h3>Pâtes crémeuses</h3>
+                        <p>Pâtes, sauce onctueuse et herbes fraîches.</p>
+                        <strong>24 DT</strong>
+                    </div>
+                </article>
+                <article class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80" alt="Pizza garnie">
+                    <div class="card-content">
+                        <h3>Pizza maison</h3>
+                        <p>Pâte fine, tomate, mozzarella et basilic.</p>
+                        <strong>26 DT</strong>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="about" id="apropos">
+            <div class="about-inner">
+                <div>
+                    <p class="eyebrow">Notre histoire</p>
+                    <h2>Un lieu simple et accueillant</h2>
+                </div>
+                <p>
+                    Le Jardin est un concept de restaurant imaginé autour du partage,
+                    de la fraîcheur et du plaisir de se retrouver autour d'un bon repas.
+                </p>
+            </div>
+        </section>
+
+        <section class="section reservation-section" id="reservation">
+            <p class="eyebrow">Votre table vous attend</p>
+            <h2>Réserver une table</h2>
+            <form id="reservationForm" class="reservation-form" novalidate>
+                <label for="customerName">Nom complet</label>
+                <input id="customerName" name="customerName" type="text" required>
+                <label for="reservationDate">Date souhaitée</label>
+                <input id="reservationDate" name="reservationDate" type="date" required>
+                <label for="guests">Nombre de personnes</label>
+                <input id="guests" name="guests" type="number" min="1" max="12" value="2" required>
+                <button class="button" type="submit">Confirmer la demande</button>
+                <p id="reservationMessage" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Le Jardin · Ouvert tous les jours de 12h à 23h · Contact : +216 00 000 000</p>
+        <p>© 2026 · Projet pédagogique</p>
+    </footer>
+</body>
+</html>

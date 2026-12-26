@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jeu pierre, feuille, ciseaux contre l'ordinateur.">
+    <title>Pierre · Feuille · Ciseaux</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <main class="game">
+        <a class="back-link" href="../index.html">← Tous les projets</a>
+        <header>
+            <p class="eyebrow">Petit défi</p>
+            <h1>Pierre · Feuille · Ciseaux</h1>
+            <p>Choisissez votre coup et jouez contre l'ordinateur.</p>
+        </header>
+
+        <section class="scoreboard" aria-label="Score">
+            <div>
+                <span>Vous</span>
+                <strong id="playerScore">0</strong>
+            </div>
+            <div class="score-divider">:</div>
+            <div>
+                <span>Ordinateur</span>
+                <strong id="computerScore">0</strong>
+            </div>
+        </section>
+
+        <section class="choices" aria-label="Votre choix">
+            <button class="choice" data-choice="rock" type="button">
+                <span aria-hidden="true">✊</span>
+                <strong>Pierre</strong>
+            </button>
+            <button class="choice" data-choice="paper" type="button">
+                <span aria-hidden="true">✋</span>
+                <strong>Feuille</strong>
+            </button>
+            <button class="choice" data-choice="scissors" type="button">
+                <span aria-hidden="true">✌️</span>
+                <strong>Ciseaux</strong>
+            </button>
+        </section>
+
+        <section class="result-panel" aria-live="polite">
+            <p id="roundResult">Faites votre choix pour commencer !</p>
+            <div class="versus">
+                <div>
+                    <span>Votre choix</span>
+                    <strong id="playerChoice">—</strong>
+                </div>
+                <div>
+                    <span>Choix ordinateur</span>
+                    <strong id="computerChoice">—</strong>
+                </div>
+            </div>
+        </section>
+
+        <div class="game-actions">
+            <button id="resetButton" class="reset-button" type="button">Réinitialiser le score</button>
+        </div>
+
+        <section class="history-section">
+            <h2>Historique des manches</h2>
+            <ol id="historyList"></ol>
+        </section>
+    </main>
+</body>
+</html>

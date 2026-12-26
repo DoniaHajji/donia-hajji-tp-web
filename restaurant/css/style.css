@@ -1,0 +1,242 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+:root {
+    --green: #526b55;
+    --green-dark: #354b39;
+    --cream: #fbf8f0;
+    --ink: #272b27;
+    --muted: #73796f;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    color: var(--ink);
+    font-family: "DM Sans", sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 17px 6%;
+    background: white;
+}
+
+.brand {
+    font-family: "Playfair Display", serif;
+    font-size: 1.7rem;
+    font-weight: 700;
+}
+
+.brand span {
+    color: var(--green);
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    color: var(--muted);
+}
+
+nav a:hover {
+    color: var(--green);
+}
+
+.menu-toggle {
+    display: none;
+    border: 0;
+    background: transparent;
+    font-size: 1.5rem;
+}
+
+.hero {
+    display: flex;
+    min-height: 520px;
+    align-items: center;
+    padding: 70px 8%;
+    color: white;
+    background:
+        linear-gradient(90deg, rgba(22, 35, 24, 0.82), rgba(22, 35, 24, 0.15)),
+        url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1800&q=85") center/cover;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.eyebrow {
+    color: #8aa58c;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+}
+
+.hero h1,
+.section h2,
+.about h2 {
+    font-family: "Playfair Display", serif;
+    line-height: 1.15;
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem, 6vw, 4.6rem);
+}
+
+.hero p:not(.eyebrow) {
+    max-width: 540px;
+    color: #f0f0e9;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 20px;
+    border: 0;
+    border-radius: 6px;
+    color: white;
+    background: var(--green);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.button:hover {
+    background: var(--green-dark);
+}
+
+.section {
+    width: min(1100px, 90%);
+    margin: auto;
+    padding: 75px 0;
+}
+
+.section h2,
+.about h2 {
+    margin-top: 8px;
+    font-size: 2.5rem;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.menu-card {
+    overflow: hidden;
+    border-radius: 12px;
+    background: var(--cream);
+    transition: transform 0.2s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-5px);
+}
+
+.menu-card img {
+    display: block;
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content p {
+    min-height: 52px;
+    color: var(--muted);
+}
+
+.card-content strong {
+    color: var(--green);
+}
+
+.about {
+    padding: 65px 5%;
+    background: var(--cream);
+}
+
+.about-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    width: min(1000px, 100%);
+    margin: auto;
+    align-items: center;
+}
+
+.about-inner > p {
+    color: var(--muted);
+}
+
+.reservation-form {
+    display: grid;
+    max-width: 560px;
+    gap: 9px;
+}
+
+.reservation-form input {
+    padding: 12px;
+    border: 1px solid #d9ded5;
+    border-radius: 6px;
+    font: inherit;
+}
+
+#reservationMessage {
+    min-height: 24px;
+    color: var(--green);
+}
+
+footer {
+    padding: 25px;
+    color: #e9eee8;
+    background: var(--green-dark);
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 760px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    nav {
+        position: absolute;
+        top: 65px;
+        right: 0;
+        left: 0;
+        display: none;
+        flex-direction: column;
+        padding: 20px 6%;
+        background: white;
+    }
+
+    nav.open {
+        display: flex;
+    }
+
+    .menu-grid,
+    .about-inner {
+        grid-template-columns: 1fr;
+    }
+}

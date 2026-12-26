@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Application simple de gestion des tâches.">
+    <title>Ma To-Do List</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <main class="app">
+        <header class="app-header">
+            <p class="eyebrow">Organisation personnelle</p>
+            <h1>Ma To-Do List</h1>
+            <p>Une petite étape à la fois.</p>
+        </header>
+
+        <section class="task-panel" aria-label="Gestion des tâches">
+            <form id="taskForm" class="task-form">
+                <label class="visually-hidden" for="taskInput">Nouvelle tâche</label>
+                <input id="taskInput" type="text" placeholder="Ajouter une tâche..." maxlength="100" autocomplete="off">
+                <button type="submit">Ajouter</button>
+            </form>
+
+            <div class="toolbar">
+                <p id="taskCount" aria-live="polite">0 tâche restante</p>
+                <div class="filters" aria-label="Filtrer les tâches">
+                    <button class="filter active" data-filter="all" type="button">Toutes</button>
+                    <button class="filter" data-filter="active" type="button">À faire</button>
+                    <button class="filter" data-filter="completed" type="button">Terminées</button>
+                </div>
+            </div>
+
+            <ul id="taskList" class="task-list"></ul>
+            <p id="emptyMessage" class="empty-message">Aucune tâche pour le moment. Ajoutez votre première tâche !</p>
+            <button id="clearCompleted" class="clear-button" type="button">Supprimer les tâches terminées</button>
+        </section>
+
+        <footer>
+            <p>Vos tâches sont sauvegardées dans ce navigateur.</p>
+        </footer>
+    </main>
+</body>
+</html>

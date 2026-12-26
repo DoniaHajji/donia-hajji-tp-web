@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CV et portfolio de Donia Hajji.">
+    <title>CV & Portfolio | Donia Hajji</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="topbar">
+        <a class="logo" href="#accueil">DH<span>.</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+        <nav id="mainNav" aria-label="Navigation principale">
+            <a href="#profil">Profil</a>
+            <a href="#formation">Formation</a>
+            <a href="#competences">Compétences</a>
+            <a href="#projets">Projets</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="accueil">
+            <div class="hero-copy">
+                <p class="eyebrow">Étudiante en E-Business</p>
+                <h1>Bonjour, je suis <span>Donia Hajji</span></h1>
+                <p>
+                    Étudiante en deuxième année E-Business à l'ESEN.
+                    Je m'intéresse au numérique, au développement web et
+                    aux nouvelles possibilités offertes par le digital.
+                </p>
+                <a class="button" href="#contact">Me contacter</a>
+            </div>
+            <div class="avatar" aria-label="Initiales de Donia Hajji">DH</div>
+        </section>
+
+        <section class="section" id="profil">
+            <p class="eyebrow">À propos</p>
+            <h2>Mon profil</h2>
+            <p class="section-intro">
+                Curieuse, motivée et désireuse d'apprendre, je développe
+                progressivement mes compétences en informatique et en commerce
+                numérique. J'aime travailler sur des projets concrets et créatifs.
+            </p>
+        </section>
+
+        <section class="section tinted" id="formation">
+            <p class="eyebrow">Parcours académique</p>
+            <h2>Formation</h2>
+            <article class="timeline-card">
+                <span class="date">2026–2027</span>
+                <h3>Deuxième année Licence E-Business</h3>
+                <p>École Supérieure d'Économie Numérique (ESEN), Manouba.</p>
+            </article>
+            <article class="timeline-card">
+                <span class="date">2023–2024</span>
+                <h3>Baccalauréat — Mention Bien</h3>
+                <p>Moyenne : 15,67 / 20.</p>
+            </article>
+        </section>
+
+        <section class="section" id="competences">
+            <p class="eyebrow">Savoir-faire</p>
+            <h2>Compétences</h2>
+            <div class="skills-grid">
+                <div class="skill"><h3>HTML</h3><p>Structure de pages web</p></div>
+                <div class="skill"><h3>Java</h3><p>Notions de programmation</p></div>
+                <div class="skill"><h3>SQL</h3><p>Requêtes et bases de données</p></div>
+                <div class="skill"><h3>C++</h3><p>Fondamentaux du langage</p></div>
+            </div>
+            <h3 class="subheading">Langues</h3>
+            <ul class="language-list">
+                <li>Arabe — langue maternelle</li>
+                <li>Français — B2</li>
+                <li>Anglais — B2</li>
+                <li>Allemand — A2</li>
+            </ul>
+        </section>
+
+        <section class="section tinted" id="projets">
+            <p class="eyebrow">Expériences pratiques</p>
+            <h2>Projets académiques</h2>
+            <div class="project-list">
+                <article class="timeline-card">
+                    <h3>Rosée Bio</h3>
+                    <p>Projet de site web fictif consacré à des produits de soin.</p>
+                </article>
+                <article class="timeline-card">
+                    <h3>Système de gestion d'hôtel</h3>
+                    <p>Projet de conception et de modélisation dans le cadre des études.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="contact">
+            <p class="eyebrow">Échangeons</p>
+            <h2>Contact</h2>
+            <form id="contactForm" class="contact-form" novalidate>
+                <label for="name">Nom complet</label>
+                <input id="name" name="name" type="text" required>
+                <label for="email">Adresse e-mail</label>
+                <input id="email" name="email" type="email" required>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+                <button class="button" type="submit">Envoyer</button>
+                <p id="formMessage" class="form-message" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026–2027 Donia Hajji · CV & Portfolio</p>
+    </footer>
+</body>
+</html>
