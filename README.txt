@@ -25,6 +25,22 @@ OUVRIR LE SITE
 TECHNOLOGIES
 HTML5, CSS3 et JavaScript natif.
 Aucun framework CSS ou bibliothèque JavaScript n'est utilisé.
+LES LIENS : 
+1. Dépôt GitHub (repository public) :  
+https://github.com/DoniaHajji/donia-hajji-tp-web
+
+2. Site principal – GitHub Pages :  
+https://doniahajji.github.io/donia-hajji-tp-web/
+
+3. Liens directs des cinq projets :
+
+CV & Portfolio : https://doniahajji.github.io/donia-hajji-tp-web/cv-portfolio/
+Restaurant : https://doniahajji.github.io/donia-hajji-tp-web/restaurant/
+To-Do List : https://doniahajji.github.io/donia-hajji-tp-web/todo-list/
+Convertisseur : https://doniahajji.github.io/donia-hajji-tp-web/convertisseur/
+Pierre-Feuille-Ciseaux : https://doniahajji.github.io/donia-hajji-tp-web/pierre-feuille-ciseaux/
+
+
 
 REMARQUES
 Les formulaires de démonstration effectuent une validation côté navigateur.
